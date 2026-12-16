@@ -3,7 +3,7 @@
 ### about me (simplified edition)
 - from Vietnam
 - dev? not really, ~~product~~ designer
-- maintaining a32 of Starlight lmao
+- maintaining a32 on Starlight lmao
 
 ### stack (sort of)
 - **languages & backend:** `Kotlin` | `Java` | `Python` | `Bash` | `Rust` _(learning)_
