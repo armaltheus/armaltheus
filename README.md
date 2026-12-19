@@ -12,7 +12,7 @@
 
 ### projects
 - **main:**
-  - [theBakeliteproject](https://github.com/TheBakeliteProject/kernel_samsung_mt6768) ([updates](https://t.me/thebakelitepjkt) | [download](https://t.me/TheBakelitePjkt%20Files)) - basically a modified kernel for the Samsung MT6768/69 family
+  - [theBakeliteproject](https://github.com/TheBakeliteProject/kernel_samsung_mt6768) ([updates](https://t.me/thebakelitepjkt) | [download](https://t.me/TheBakelitePjkt_Files)) - basically a modified kernel for the Samsung MT6768/69 family
     - _updating..._
 - **side:**
   - [ProjectRequiem](https://github.com/dotarma/projectrequiem-source) | [web](https://projectrequiem.ncatt.io.vn/) - a very _hardcore_ mode for **Resident Evil 9 Requiem**
